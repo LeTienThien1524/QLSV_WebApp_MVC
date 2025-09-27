@@ -1,0 +1,43 @@
+﻿@model IEnumerable<QLSV_WebApp.Models.SinhVien>
+
+@{
+    ViewBag.Title = "Danh sách sinh viên";
+}
+
+<h2>@ViewBag.Title</h2>
+
+@using (Html.BeginForm("Index", "SinhVien", FormMethod.Get))
+{
+    <p>
+        Nhập tìm kiếm: @Html.TextBox("searchString", ViewBag.CurrentFilter as string, new { @class = "form-control", style = "width: 300px; display: inline;" })
+        <input type="submit" value="Tìm kiếm" class="btn btn-primary" />
+        @Html.ActionLink("Thêm mới", "Create", null, new { @class = "btn btn-primary" })
+    </p>
+}
+
+<table class="table table-striped">
+    <tr>
+        <th>Mã SV</th>
+        <th>Họ tên</th>
+        <th>Ngày sinh</th>
+        <th>Lớp</th>
+        <th>Quê quán</th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.MaSV</td>
+            <td>@item.HoTen</td>
+            <td>@item.NgaySinh.ToString("dd/MM/yyyy")</td>
+            <td>@item.Lop</td>
+            <td>@item.QueQuan</td>
+            <td>
+                @Html.ActionLink("Sửa", "Edit", new { id = item.MaSV }) |
+                @Html.ActionLink("Chi tiết", "Details", new { id = item.MaSV }) |
+                @Html.ActionLink("Xóa", "Delete", new { id = item.MaSV })
+            </td>
+        </tr>
+    }
+</table>

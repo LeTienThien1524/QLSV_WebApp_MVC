@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|c:\\users\\le tien thien\\source\\repos\\qlsv_webapp\\qlsv_webapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\views\\sinhvien\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\views\\sinhvien\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\views\\sinhvien\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\views\\sinhvien\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\views\\sinhvien\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\views\\sinhvien\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\views\\sinhvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\views\\sinhvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\models\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\models\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\models\\qlsvcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\models\\qlsvcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\qlsv_webapp\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F840EB98-2F85-4E0F-8394-5813133D852C}|QLSV_WebApp\\QLSV_WebApp.csproj|solutionrelative:qlsv_webapp\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Views\\SinhVien\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Edit.cshtml",
+              "RelativeToolTip": "QLSV_WebApp\\Views\\SinhVien\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T16:55:42.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Details.cshtml",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Views\\SinhVien\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Details.cshtml",
+              "RelativeToolTip": "QLSV_WebApp\\Views\\SinhVien\\Details.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T16:55:38.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Views\\SinhVien\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Delete.cshtml",
+              "RelativeToolTip": "QLSV_WebApp\\Views\\SinhVien\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T16:55:33.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Create.cshtml",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Views\\SinhVien\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Create.cshtml",
+              "RelativeToolTip": "QLSV_WebApp\\Views\\SinhVien\\Create.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T16:55:28.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Models\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Models\\SinhVien.cs",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Models\\SinhVien.cs",
+              "RelativeToolTip": "QLSV_WebApp\\Models\\SinhVien.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:55:16.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QLSVContext.cs",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Models\\QLSVContext.cs",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Models\\QLSVContext.cs",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Models\\QLSVContext.cs",
+              "RelativeToolTip": "QLSV_WebApp\\Models\\QLSVContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:55:13.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Web.config",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Web.config",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Web.config",
+              "RelativeToolTip": "QLSV_WebApp\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-21T16:32:15.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Views\\SinhVien\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Views\\SinhVien\\Index.cshtml",
+              "RelativeToolTip": "QLSV_WebApp\\Views\\SinhVien\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T16:55:47.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SinhVienController.cs",
+              "DocumentMoniker": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Controllers\\SinhVienController.cs",
+              "RelativeDocumentMoniker": "QLSV_WebApp\\Controllers\\SinhVienController.cs",
+              "ToolTip": "C:\\Users\\Le Tien Thien\\source\\repos\\QLSV_WebApp\\QLSV_WebApp\\Controllers\\SinhVienController.cs",
+              "RelativeToolTip": "QLSV_WebApp\\Controllers\\SinhVienController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:55:00.324Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

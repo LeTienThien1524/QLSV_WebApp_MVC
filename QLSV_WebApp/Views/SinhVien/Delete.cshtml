@@ -1,0 +1,38 @@
+﻿@model QLSV_WebApp.Models.SinhVien
+
+@{
+    ViewBag.Title = "Xóa sinh viên";
+}
+
+<h2>@ViewBag.Title</h2>
+
+<h3>Bạn có chắc chắn muốn xóa sinh viên này không?</h3>
+<div>
+    <h4>Thông tin sinh viên</h4>
+    <dl class="dl-horizontal">
+        <dt>Mã SV</dt>
+        <dd>@Model.MaSV</dd>
+
+        <dt>Họ tên</dt>
+        <dd>@Model.HoTen</dd>
+
+        <dt>Ngày sinh</dt>
+        <dd>@Model.NgaySinh.ToString("dd/MM/yyyy")</dd>
+
+        <dt>Giới tính</dt>
+        <dd>@Model.GioiTinh</dd>
+
+        <dt>Lớp</dt>
+        <dd>@Model.Lop</dd>
+
+        <dt>Quê quán</dt>
+        <dd>@Model.QueQuan</dd>
+    </dl>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-danger">Xóa</button>
+        @Html.ActionLink("Hủy", "Index", null, new { @class = "btn btn-default" })
+    }
+</div>
